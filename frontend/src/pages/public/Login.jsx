@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { useForm } from 'react-form-hook'; // wait, we installed react-hook-form
+import { useForm } from 'react-hook-form';
 import { useForm as useRHForm } from 'react-hook-form';
 import axiosInstance from '../../../api/axios';
 import { useAuth } from '../../../context/AuthContext';

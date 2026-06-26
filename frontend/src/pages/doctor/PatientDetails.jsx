@@ -1,7 +1,7 @@
 import React from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
-import axiosInstance from '../../../api/axios';
+import axiosInstance from '../../api/axios';
 import Loader from '../../components/Loader';
 import { FileText, ArrowLeft } from 'lucide-react';
 

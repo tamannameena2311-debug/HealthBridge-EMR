@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { useAuth } from '../../../context/AuthContext';
-import axiosInstance from '../../../api/axios';
+import { useAuth } from '../../context/AuthContext';
+import axiosInstance from '../../api/axios';
 import { toast } from 'react-toastify';
 import Loader from '../../components/Loader';
 

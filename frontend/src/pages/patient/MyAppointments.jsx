@@ -1,6 +1,6 @@
 import React from 'react';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
-import axiosInstance from '../../../api/axios';
+import axiosInstance from '../../api/axios';
 import Loader from '../../components/Loader';
 import Table from '../../components/Table';
 import { toast } from 'react-toastify';

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
-import axiosInstance from '../../../api/axios';
+import axiosInstance from '../../api/axios';
 import Loader from '../../components/Loader';
 import { FileText, ChevronDown, ChevronUp } from 'lucide-react';
 

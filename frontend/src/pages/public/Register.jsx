@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useForm } from 'react-hook-form';
-import axiosInstance from '../../../api/axios';
-import { useAuth } from '../../../context/AuthContext';
+import axiosInstance from '../../api/axios';
+import { useAuth } from '../../context/AuthContext';
 import { toast } from 'react-toastify';
 import { Activity } from 'lucide-react';
 

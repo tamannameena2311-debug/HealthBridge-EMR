@@ -1,6 +1,6 @@
 import React from 'react';
 import { useQuery } from '@tanstack/react-query';
-import axiosInstance from '../../../api/axios';
+import axiosInstance from '../../api/axios';
 import Loader from '../../components/Loader';
 import StatCard from '../../components/StatCard';
 import { Users, Stethoscope, Calendar, Clock, Activity, FileText } from 'lucide-react';

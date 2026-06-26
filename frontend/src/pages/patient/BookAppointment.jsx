@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
-import axiosInstance from '../../../api/axios';
+import axiosInstance from '../../api/axios';
 import Loader from '../../components/Loader';
 import { toast } from 'react-toastify';
 import { useNavigate } from 'react-router-dom';
